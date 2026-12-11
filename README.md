@@ -1,34 +1,38 @@
-# [PACKAGE_NAME] 
+# A2JMIDID 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/a2jmidid)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+A daemon for exposing legacy ALSA sequencer applications in JACK MIDI system.
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://github.com/jackaudio/a2jmidid       |   
+| License(s)        | GPL-2.0-or-later       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 31.1 KB       |   
+| Installed Sise    | 96.1 KB       |   
+| Last Buid         | 2025-08-25 18:43 UTC       |    
+| Last Updated      | 2025-08-25 18:51 UTC       |   
+| Signature Date    | 2025-08-25 18:49 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main          | Make  | Optional    | Check | Required |
+|---------------|-------|-------------|-------|----------|
+| alsa-lib      | meson | bash        | None  | jack2    |
+| dbus          |       | python-dbus |       |          |
+| glibc         |       |             |       |          |
+| pipewire-jack |       |             |       |          |
+| jack2         |       |             |       |          |
 
 
 
